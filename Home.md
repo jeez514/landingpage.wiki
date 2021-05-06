@@ -1,4 +1,9 @@
-Landing page image : 3 versions of the landing page 
+Landing page image : 3 versions of the landing page for project 1 and 2.
+
+Here's a live version : 
+
+https://infinityprotocol-1.carrd.co/
+
 
 ![](https://image.noelshack.com/fichiers/2021/18/4/1620320992-infinite-homepage.png)
 
